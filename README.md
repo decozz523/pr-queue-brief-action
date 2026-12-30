@@ -51,7 +51,7 @@ The token is sent only to the GitHub API. It is not printed or written to the re
 
 ## Development
 
-Requires Node.js 20 or later. The entry point is `index.js`; it has no third-party runtime dependencies. To check syntax locally, run `node --check index.js`.
+Requires Node.js 24 or later. The entry point is `index.js`; it has no third-party runtime dependencies. To check syntax locally, run `node --check index.js`.
 
 ## Contributing
 
