@@ -1,0 +1,18 @@
+name: PR Queue Brief
+description: Write a read-only, maintainer-friendly summary of open pull requests to the GitHub Actions job summary.
+author: PR Queue Brief contributors
+inputs:
+  github-token:
+    description: Token with pull-requests: read permission for the current repository.
+    required: true
+  stale-days:
+    description: Mark pull requests with no update for this many days as stale.
+    required: false
+    default: "14"
+  max-items:
+    description: Maximum number of oldest-updated open pull requests to include (1-100).
+    required: false
+    default: "100"
+runs:
+  using: node20
+  main: index.js
